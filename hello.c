@@ -1,6 +1,9 @@
-#include <stdio.h>// This is a comment in C. It will be ignored by the compiler.
+#include <stdio.h>
+#include <cs50.h>
 int main(void)
 {
-    printf("hello, world\n");
+  string name=get_string("what is your name?\n");
+  printf("hello, %s\n", name);
     return 0;
 }
+
